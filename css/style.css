@@ -1,0 +1,72 @@
+body {
+  background: linear-gradient(to right, #6dd5ed, #4021b0);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.conteudo-central {
+  background-color: rgb(229, 208, 253);
+  width: 80%;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.foot {
+  position: fixed; 
+  bottom: 0; 
+  left: 0; 
+  width: 100%; 
+
+  background-color: #333;
+  color: #ccc; 
+  text-align: center; 
+  padding: 10px 0; 
+  font-size: 0.9em; 
+  z-index: 1000; 
+}
+
+table {
+  width: 80%;
+  border-collapse: collapse; 
+  margin: 20px auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+#tabela {
+  width: 80%; 
+  border-collapse: collapse; 
+  margin: 20px auto; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+thead {
+  background-color: #184677; 
+  color: white; 
+}
+
+
+th,
+td {
+  border: 1px solid #030303; 
+  padding: 12px 15px; 
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #53bbeb; 
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #5b8994;
+}
+
+
+tbody tr:hover {
+  background-color: #066e8d; 
+}
